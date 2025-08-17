@@ -2,9 +2,8 @@ import re
 
 import openai
 
-openai.api_key = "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"
+openai.api_key = "<Enter your API key>"
 
-# Set up your fine-tuned model ID (replace this with your actual model ID)
 model_id = "ft:gpt-3.5-turbo-0125:personal::BM4YBi5j"
 
 # Construct the user message in the specified format
