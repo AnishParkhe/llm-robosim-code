@@ -1,0 +1,28 @@
+<mujoco model="BaseScene">
+    <statistic center="0.35 0 0.75" extent="1"/>
+    <include file="../common/objects/table.xml"/>
+
+    <visual>
+        <headlight diffuse="0.6 0.6 0.6" ambient="0.1 0.1 0.1" specular="0 0 0"/>
+        <global elevation="-20" azimuth="225" offwidth="600" offheight="480"/>
+        <quality shadowsize="8192"/>
+    </visual>
+
+    <asset>
+        <texture name="grid" type="2d" builtin="checker" rgb1="0.6 0.6 0.6" rgb2="0.6 0.6 0.6" mark="cross"
+            markrgb="1 1 1" width="512" height="512"/>
+        <material name="grid" texture="grid" texrepeat="1 1" texuniform="true"/>
+        <texture name="skybox" type="skybox" builtin="gradient" rgb1="0.6 0.6 0.6" rgb2="0.6 0.6 0.6" width="1024"
+            height="1024"/>
+    </asset>
+
+    <worldbody>
+        <light name="global" pos="0 0 2" directional="true" castshadow="false"/>
+        <light name="spotlight" pos="0.25 0 .5" dir="0 0 -1" cutoff="100" castshadow="false" diffuse="0.3 0.3 0.3"/>
+        <geom name="floor" size="10 10 0.01" type="plane" material="grid" group="1"/>
+
+        <!-- Camera -->
+        <camera name="default" pos="1.75 0 1.175" xyaxes="0 1 0 -0.285 0 0.959"/>
+        <camera name="side" pos="0.448 1.292 1.291" xyaxes="-1 0 0 0 -0.395 0.919"/>
+    </worldbody>
+</mujoco>

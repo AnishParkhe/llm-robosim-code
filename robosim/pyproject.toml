@@ -1,0 +1,30 @@
+[build-system]
+requires = ["flit_core >= 3.4"]
+build-backend = "flit_core.buildapi"
+
+[project]
+name = "robosim"
+version = "0.1.0"
+description = "RoboSim: Simple Robot Simulator in MuJoCo"
+authors = [
+    {name = "Jonathan Zamora", email = "jonathan.zamora@usc.edu"},
+]
+requires-python = ">=3.11"
+dependencies = [
+  "mujoco",
+  "dm_control",
+  "mink[examples]",
+  "gymnasium<1",
+  "stable-baselines3[extra]",
+  "numpy<2",
+  "ruff",
+  "wandb",
+  "mediapy",
+  "moviepy",
+  "tyro",
+  "rerun-sdk",
+  "pydualsense",
+  "furo",
+  "sphinx-autobuild",
+  "myst-parser",
+]

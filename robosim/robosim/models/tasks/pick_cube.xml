@@ -1,0 +1,69 @@
+<mujoco model="PickAndPlace">
+    <include file="base_scene.xml"/>
+
+    <worldbody>
+        <!-- Red Cube -->
+        <body name="red_cube" pos="0.5 -0.2 0.515">
+            <joint name="x_red" axis="1 0 0" type="slide"/>
+            <joint name="y_red" axis="0 1 0" type="slide"/>
+            <joint name="z_red" axis="0 0 1" type="slide"/>
+            <geom name="red_cube" type="box" size="0.015 0.015 0.015" rgba="1 0 0 1" solref="0.005 1"/>
+        </body>
+
+        <!-- Green Cube -->
+        <body name="green_cube" pos="0.575 -0.2 0.515">
+            <joint name="x_green" axis="1 0 0" type="slide"/>
+            <joint name="y_green" axis="0 1 0" type="slide"/>
+            <joint name="z_green" axis="0 0 1" type="slide"/>
+            <geom name="green_cube" type="box" size="0.015 0.015 0.015" rgba="0 1 0 1" solref="0.005 1"/>
+        </body>
+
+        <!-- Blue Cube -->
+        <body name="blue_cube" pos="0.65 -0.2 0.515">
+            <joint name="x_blue" axis="1 0 0" type="slide"/>
+            <joint name="y_blue" axis="0 1 0" type="slide"/>
+            <joint name="z_blue" axis="0 0 1" type="slide"/>
+            <geom name="blue_cube" type="box" size="0.015 0.015 0.015" rgba="0 0 1 1" solref="0.005 1"/>
+        </body>
+
+        <!-- Yellow Cube -->
+        <body name="yellow_cube" pos="0.725 -0.2 0.515">
+            <joint name="x_yellow" axis="1 0 0" type="slide"/>
+            <joint name="y_yellow" axis="0 1 0" type="slide"/>
+            <joint name="z_yellow" axis="0 0 1" type="slide"/>
+            <geom name="yellow_cube" type="box" size="0.015 0.015 0.015" rgba="1 1 0 1" solref="0.005 1"/>
+        </body>
+
+        <!-- Brown Cube -->
+        <body name="brown_cube" pos="0.5 0.2 0.515">
+            <joint name="x_brown" axis="1 0 0" type="slide"/>
+            <joint name="y_brown" axis="0 1 0" type="slide"/>
+            <joint name="z_brown" axis="0 0 1" type="slide"/>
+            <geom name="brown_cube" type="box" size="0.015 0.015 0.015" rgba="0.4 0.2 0.1 1" solref="0.005 1"/>
+        </body>
+
+        <!-- Orange Cube -->
+        <body name="orange_cube" pos="0.575 0.2 0.515">
+            <joint name="x_orange" axis="1 0 0" type="slide"/>
+            <joint name="y_orange" axis="0 1 0" type="slide"/>
+            <joint name="z_orange" axis="0 0 1" type="slide"/>
+            <geom name="orange_cube" type="box" size="0.015 0.015 0.015" rgba="1 0.5 0 1" solref="0.005 1"/>
+        </body>
+
+        <!-- Black Cube -->
+        <body name="black_cube" pos="0.65 0.2 0.515">
+            <joint name="x_black" axis="1 0 0" type="slide"/>
+            <joint name="y_black" axis="0 1 0" type="slide"/>
+            <joint name="z_black" axis="0 0 1" type="slide"/>
+            <geom name="black_cube" type="box" size="0.015 0.015 0.015" rgba="0 0 0 1" solref="0.005 1"/>
+        </body>
+
+        <!-- Gray Cube -->
+        <body name="gray_cube" pos="0.725 0.2 0.515">
+            <joint name="x_gray" axis="1 0 0" type="slide"/>
+            <joint name="y_gray" axis="0 1 0" type="slide"/>
+            <joint name="z_gray" axis="0 0 1" type="slide"/>
+            <geom name="gray_cube" type="box" size="0.015 0.015 0.015" rgba="0.5 0.5 0.5 1" solref="0.005 1"/>
+        </body>
+    </worldbody>
+</mujoco>

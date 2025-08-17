@@ -1,0 +1,6 @@
+<mujoco>
+    <asset>
+        <texture name="wood" type="cube" height="1" width="1" file="./wood.png" />
+        <material name="wood" texture="wood" rgba="0.6 0.6 0.6 1" texuniform="false" />
+    </asset>
+</mujoco>

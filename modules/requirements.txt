@@ -1,0 +1,5 @@
+sounddevice
+scipy
+transformers
+torch  # Required backend for transformers
+openai  # Required for OpenAI API

@@ -1,0 +1,12 @@
+<mujoco>
+    <include file="../textures/textures.xml"/>
+    <worldbody>
+        <body name="table" pos="0 0 0.375" quat="0.707 0 0 0.707">
+            <geom name="table_top" type="box" size="0.5 0.75 0.025" pos="0 -0.4 0.1" material="wood"/>
+            <geom name="leg1" pos="0.475 0.325 -0.15" type="box" size="0.025 0.025 0.225" rgba="0.1 0.1 0.1 1"/>
+            <geom name="leg2" pos="-0.475 0.325 -0.15" type="box" size="0.025 0.025 0.225" rgba="0.1 0.1 0.1 1"/>
+            <geom name="leg3" pos="0.475 -1.125 -0.15" type="box" size="0.025 0.025 0.225" rgba="0.1 0.1 0.1 1"/>
+            <geom name="leg4" pos="-0.475 -1.125 -0.15" type="box" size="0.025 0.025 0.225" rgba="0.1 0.1 0.1 1"/>
+        </body>
+    </worldbody>
+</mujoco>
